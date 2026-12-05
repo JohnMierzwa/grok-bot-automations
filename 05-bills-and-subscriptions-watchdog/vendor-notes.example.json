@@ -1,0 +1,19 @@
+{
+  "note": "Fictional vendors. Amounts are example inputs for the watchdog, not a bill Riley received.",
+  "vendors": [
+    {
+      "id": "vendor_example_cinder_mail",
+      "name": "Cinder Mail",
+      "billingFrom": "billing@cindermail.example",
+      "priorAmount": "29.00 USD",
+      "cancelIfRenewing": true
+    },
+    {
+      "id": "vendor_example_brightledger",
+      "name": "BrightLedger",
+      "billingFrom": "receipts@brightledger.example",
+      "priorAmount": "19.00 USD",
+      "cancelIfRenewing": false
+    }
+  ]
+}

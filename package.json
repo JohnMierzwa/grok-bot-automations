@@ -1,0 +1,18 @@
+{
+  "name": "grok-bot-automations",
+  "private": true,
+  "type": "module",
+  "description": "Public showcase of small-business routines for Grok Bot.",
+  "scripts": {
+    "check:mermaid": "node scripts/check-mermaid.mjs",
+    "typecheck": "npm run typecheck --prefix 01-website-inquiry-to-crm/webhook && npm run typecheck --prefix 05-bills-and-subscriptions-watchdog",
+    "test": "node scripts/check-mermaid.mjs && npm test --prefix 01-website-inquiry-to-crm/webhook && npm test --prefix 05-bills-and-subscriptions-watchdog"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1",
+    "mermaid": "^12.4.1"
+  }
+}

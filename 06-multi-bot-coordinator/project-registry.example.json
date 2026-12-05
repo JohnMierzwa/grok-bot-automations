@@ -1,0 +1,55 @@
+{
+  "note": "Shared project file for the chief and specialist bots. Fictional business. Not a security boundary. resultTemplate shows the fields and is not a weekly report.",
+  "version": 1,
+  "timezone": "America/Denver",
+  "bots": [
+    {
+      "id": "chief",
+      "tuesday": "08:30",
+      "rollup": "09:20",
+      "role": "Writes assignments and posts one check-in. Does not scan Gmail or draft customer mail."
+    },
+    {
+      "id": "intake",
+      "tuesday": "08:40",
+      "role": "Website inquiries and CRM leads, on the webhook routine. Tuesday is a status report only."
+    },
+    {
+      "id": "relationships",
+      "tuesday": "08:50",
+      "role": "Re-engagement drafts, missed-call texts, and review drafts. Tuesday is a status report only."
+    },
+    {
+      "id": "inbox",
+      "tuesday": "09:00",
+      "role": "Weekday header search and routing. Tuesday does not search again."
+    },
+    {
+      "id": "bills",
+      "tuesday": "09:10",
+      "role": "Monday billing scan. Tuesday reports flags already written down."
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_example_north_mesa",
+      "name": "North Mesa Field Services",
+      "status": "active",
+      "goal": "File new inquiries the same day, and leave every customer-facing draft for Riley Chen to approve.",
+      "specialists": ["intake", "relationships", "inbox", "bills"],
+      "assignments": {},
+      "results": {}
+    }
+  ],
+  "handoff": {
+    "messages": "one result message",
+    "include": ["projectId", "bot", "result", "exceptions", "approvalWaiting"],
+    "doNotSend": ["acknowledgement", "greeting", "restatement of the assignment"]
+  },
+  "resultTemplate": {
+    "bot": "intake",
+    "result": "<one sentence on what is already true in that bot's notes>",
+    "exceptions": [],
+    "approvalWaiting": "<drafts still unsent, or none>"
+  }
+}
