@@ -1,0 +1,35 @@
+{
+  "note": "Illustrative header search. Not a mailbox export. Bodies are omitted on purpose.",
+  "messages": [
+    {
+      "id": "msg_example_2001",
+      "from": "alex.rivera@example.com",
+      "date": "2026-12-04T18:12:00-07:00",
+      "subject": "Quote for spring cleanup"
+    },
+    {
+      "id": "msg_example_2002",
+      "from": "billing@cindermail.example",
+      "date": "2026-12-04T09:05:00-07:00",
+      "subject": "Your Cinder Mail renewal"
+    },
+    {
+      "id": "msg_example_2003",
+      "from": "missed-calls@phone.example",
+      "date": "2026-12-04T15:40:00-07:00",
+      "subject": "Missed call from Taylor Brooks"
+    },
+    {
+      "id": "msg_example_2004",
+      "from": "news@citypaper.example",
+      "date": "2026-12-04T07:00:00-07:00",
+      "subject": "Albuquerque weekend events"
+    },
+    {
+      "id": "msg_example_2005",
+      "from": "receipts@brightledger.example",
+      "date": "2026-12-03T11:20:00-07:00",
+      "subject": "BrightLedger receipt"
+    }
+  ]
+}

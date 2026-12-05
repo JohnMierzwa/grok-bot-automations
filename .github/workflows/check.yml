@@ -1,0 +1,22 @@
+name: check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Diagrams
+        run: npm install && node scripts/check-mermaid.mjs
+      - name: Inquiry webhook
+        working-directory: 01-website-inquiry-to-crm/webhook
+        run: npm install && npm test && npm run typecheck
+      - name: Bills pacing
+        working-directory: 05-bills-and-subscriptions-watchdog
+        run: npm install && npm test && npm run typecheck

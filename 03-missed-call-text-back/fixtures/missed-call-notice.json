@@ -1,0 +1,8 @@
+{
+  "note": "Shape of a missed-call email. The sender and the caller are fictional.",
+  "from": "North Mesa Phone <missed-calls@phone.example>",
+  "to": "riley.chen@northmesa.example",
+  "subject": "Missed call from Taylor Brooks",
+  "date": "2026-12-05T15:40:00-07:00",
+  "body": "Missed call\nCaller: Taylor Brooks\nPhone: (505) 555-0144\nTime: 3:40 PM America/Denver\nDuration: 0 seconds\nVoicemail: none"
+}

@@ -1,0 +1,58 @@
+{
+  "note": "Fictional records for the demos in this repository. Domains are reserved example names. This is not a customer export and not a report of work done.",
+  "business": {
+    "id": "biz_example_north_mesa",
+    "name": "North Mesa Field Services",
+    "city": "Albuquerque, NM",
+    "timezone": "America/Denver",
+    "site": "https://northmesa.example",
+    "owner": {
+      "name": "Riley Chen",
+      "email": "riley.chen@northmesa.example",
+      "phone": "+15055550100"
+    }
+  },
+  "customers": [
+    {
+      "id": "cust_example_1001",
+      "name": "Alex Rivera",
+      "email": "alex.rivera@example.com",
+      "phone": "+15055550114",
+      "business": "Rivera Studio",
+      "lastCompletedJobOn": "2026-05-01",
+      "doNotContact": false,
+      "notes": "Seasonal yard cleanup. No review link on file."
+    },
+    {
+      "id": "cust_example_1002",
+      "name": "Jordan Hale",
+      "email": "jordan.hale@example.com",
+      "phone": "+15055550118",
+      "business": "Hale Household",
+      "lastCompletedJobOn": "2026-11-22",
+      "doNotContact": false,
+      "notes": "Recent visit. Leave them out of re-engagement."
+    },
+    {
+      "id": "cust_example_1003",
+      "name": "Sam Okonkwo",
+      "email": "sam.okonkwo@example.com",
+      "phone": "+15055550126",
+      "business": "Okonkwo Workshop",
+      "lastCompletedJobOn": "2025-06-01",
+      "doNotContact": false,
+      "notes": "Last job was a gate repair. No price or discount is recorded."
+    },
+    {
+      "id": "cust_example_1004",
+      "name": "Casey Nguyen",
+      "email": "casey.nguyen@example.com",
+      "phone": "+15055550131",
+      "business": "Nguyen Residence",
+      "lastCompletedJobOn": "2025-01-15",
+      "doNotContact": true,
+      "notes": "Asked not to be contacted. Skip in every routine."
+    }
+  ],
+  "leads": []
+}

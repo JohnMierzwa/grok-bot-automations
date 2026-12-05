@@ -1,0 +1,28 @@
+{
+  "note": "Header matches for the cheap-first triage routine. Illustrative only.",
+  "projectId": "proj_example_north_mesa",
+  "maxIdsPerRun": 60,
+  "routes": [
+    {
+      "id": "new-inquiry",
+      "subjectContains": ["quote", "estimate", "inquiry"],
+      "fromAddresses": [],
+      "openBody": true,
+      "handOffTo": "intake"
+    },
+    {
+      "id": "billing",
+      "subjectContains": ["invoice", "receipt", "renewal", "subscription"],
+      "fromAddresses": [],
+      "openBody": false,
+      "handOffTo": "bills"
+    },
+    {
+      "id": "missed-call",
+      "subjectContains": ["missed call"],
+      "fromAddresses": ["missed-calls@phone.example"],
+      "openBody": true,
+      "handOffTo": "relationships"
+    }
+  ]
+}
